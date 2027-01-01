@@ -14,4 +14,4 @@ RUN chmod +x /app/index.x86_64
 
 EXPOSE 10000
 
-CMD ["/app/index.x86_64", "--headless","--verbose"]]
+CMD ["/app/index.x86_64", "--headless","--verbose"]
